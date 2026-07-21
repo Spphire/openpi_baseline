@@ -1,0 +1,18 @@
+{
+  "/mnt/model/nm_dataset/chip_paralle_0710_742episodes": {
+    "skip_episode_start_frames": 5,
+    "skip_episode_end_frames": 0
+  },
+  "/mnt/model/nm_dataset/chip_recovery_clamp_561episodes": {
+    "skip_episode_start_frames": 5,
+    "skip_episode_end_frames": 0
+  },
+  "/mnt/model/nm_dataset/chip_recovery_place_700episodes": {
+    "skip_episode_start_frames": 5,
+    "skip_episode_end_frames": 0
+  },
+  "/mnt/model/nm_dataset/chip_recovery_slide_672episodes": {
+    "skip_episode_start_frames": 5,
+    "skip_episode_end_frames": 0
+  }
+}
